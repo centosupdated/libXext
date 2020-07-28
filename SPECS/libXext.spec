@@ -4,8 +4,8 @@
 
 Summary: X.Org X11 libXext runtime library
 Name: libXext
-Version: 1.3.3
-Release: 9%{?gitdate:.%{gitdate}git%{gitversion}}%{?dist}
+Version: 1.3.4
+Release: 1%{?gitdate:.%{gitdate}git%{gitversion}}%{?dist}
 License: MIT
 Group: System Environment/Libraries
 URL: http://www.x.org
@@ -89,6 +89,15 @@ rm -rf $RPM_BUILD_ROOT%{_docdir}
 %{_mandir}/man3/*.3*
 
 %changelog
+* Thu Jun 04 2020 Benjamin Tissoires <benjamin.tissoires@redhat.com> - 1.3.4-1
+- libXext 1.3.4
+
+* Fri Feb 01 2019 Fedora Release Engineering <releng@fedoraproject.org> - 1.3.3-11
+- Rebuilt for https://fedoraproject.org/wiki/Fedora_30_Mass_Rebuild
+
+* Fri Jul 13 2018 Fedora Release Engineering <releng@fedoraproject.org> - 1.3.3-10
+- Rebuilt for https://fedoraproject.org/wiki/Fedora_29_Mass_Rebuild
+
 * Fri Jun 29 2018 Adam Jackson <ajax@redhat.com> - 1.3.3-9
 - Use ldconfig scriptlet macros
 
